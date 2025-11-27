@@ -201,14 +201,6 @@ Navigate to Settings > Spaced Repetition to adjust:
 - Toggle haptic feedback
 - Show/hide answer timer
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit changes: `git commit -m 'Add amazing feature'`
-4. Push to branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -218,14 +210,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Anki](https://apps.ankiweb.net/) for pioneering spaced repetition software
 - [SM-2 Algorithm](https://www.supermemo.com/en/archives1990-2015/english/ol/sm2) by Piotr Wozniak
 - Apple's SwiftUI and SwiftData teams for excellent frameworks
-
-## Roadmap
-
-- [ ] iCloud sync
-- [ ] FSRS algorithm option
-- [ ] Markdown support in cards
-- [ ] LaTeX math rendering
-- [ ] Import from Anki Desktop (.apkg files)
-- [ ] Widgets for due card count
-- [ ] Apple Watch companion app
-- [ ] Shortcuts integration
